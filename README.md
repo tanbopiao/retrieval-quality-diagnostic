@@ -76,3 +76,8 @@ so it is safe to email to us for a quality improvement proposal.
 MIT — the bundled retrieval engine (`retrieval_quality_diag/` package:
 chunking, BM25 retrieval, store, version handling) is MIT-licensed, from the
 [sop-retrieval-mcp](https://github.com/tanbopiao/sop-retrieval-mcp) project.
+
+## MCP / Skill 封装
+
+- **MCP**：`pip install mcp && python mcp_server.py`（stdio 传输），暴露只读体检工具；门面依赖 `mcp>=1.0`，诊断内核保持纯标准库。
+- **Skill**：仓库根目录带 `SKILL.md`（Agent Skills 格式），可直接挂入支持技能的智能体。
