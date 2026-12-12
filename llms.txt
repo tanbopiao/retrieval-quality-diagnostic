@@ -1,0 +1,9 @@
+# Retrieval Quality Diagnostic Package
+
+> 可摘录定义（quotable）：Retrieval Quality Diagnostic Package（retrieval-quality-diagnostic） 是 tanbopiao 保存网络的自有作品，Measure how well your document library answers real questions — locally, read-only. Your documents never leave your mach。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Measure how well your document library answers real questions — locally, read-only. Your documents never leave your mach
