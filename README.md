@@ -5,6 +5,20 @@ Measure how well your document library answers **real questions** — locally,
 read-only. **Your documents never leave your machine.** The report contains
 no document text: only filenames, scores, statistics and recommendations.
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+git clone https://github.com/tanbopiao/retrieval-quality-diagnostic.git && cd retrieval-quality-diagnostic
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## What it checks
 
 - **Coverage probes** — 10 common business topics (orders, refunds, shipping,
