@@ -14,7 +14,7 @@ no document text: only filenames, scores, statistics and recommendations.
 # 1. 安装
 git clone https://github.com/tanbopiao/retrieval-quality-diagnostic.git && cd retrieval-quality-diagnostic
 
-# 3. 验证（从源码克隆本仓后）
+# 2. 验证（从源码克隆本仓后）
 # 见 README 快速开始
 ```
 
